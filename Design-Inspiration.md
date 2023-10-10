@@ -1,4 +1,4 @@
-# These are the designs that inspired the various pages.
+# These are the designs that inspired the various pages
 
 ## Landing page Inspiration
 ![landing-page-ins](https://github.com/Michael-c7/stockOptima/assets/58267348/07820596-0efb-4399-bbad-7d76307740c2)
