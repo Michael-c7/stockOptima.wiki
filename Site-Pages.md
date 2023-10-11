@@ -36,5 +36,9 @@ https://github.com/Michael-c7/stockOptima/assets/58267348/60cff724-7e6f-481a-837
 ### Lowest Quantity products
 ![stats2](https://github.com/Michael-c7/stockOptima/assets/58267348/db65d17c-b825-41fc-ae04-61ef1a30ef84)
 
+## 404 Error Page
+![Screenshot 2023-10-10 191326](https://github.com/Michael-c7/stockOptima/assets/58267348/1a427040-e06f-43a5-85e3-ef049283cdc1)
+
+
 
 
