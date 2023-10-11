@@ -1,4 +1,4 @@
-## Video of all pages
+## Video of a bunch of pages
 https://github.com/Michael-c7/stockOptima/assets/58267348/60cff724-7e6f-481a-837d-a4576068579d
 
 
